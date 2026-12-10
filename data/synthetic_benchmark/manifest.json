@@ -1,0 +1,153 @@
+{
+  "areas": [
+    5
+  ],
+  "num_patches": 69,
+  "patch_size": 8192,
+  "rooms": [
+    "Area_5/conferenceRoom_1",
+    "Area_5/conferenceRoom_2",
+    "Area_5/conferenceRoom_3",
+    "Area_5/hallway_1",
+    "Area_5/hallway_10",
+    "Area_5/hallway_11",
+    "Area_5/hallway_12",
+    "Area_5/hallway_13",
+    "Area_5/hallway_14",
+    "Area_5/hallway_15",
+    "Area_5/hallway_2",
+    "Area_5/hallway_3",
+    "Area_5/hallway_4",
+    "Area_5/hallway_5",
+    "Area_5/hallway_6",
+    "Area_5/hallway_7",
+    "Area_5/hallway_8",
+    "Area_5/hallway_9",
+    "Area_5/lobby_1",
+    "Area_5/lobby_1",
+    "Area_5/office_1",
+    "Area_5/office_10",
+    "Area_5/office_11",
+    "Area_5/office_12",
+    "Area_5/office_13",
+    "Area_5/office_14",
+    "Area_5/office_15",
+    "Area_5/office_16",
+    "Area_5/office_17",
+    "Area_5/office_18",
+    "Area_5/office_19",
+    "Area_5/office_2",
+    "Area_5/office_20",
+    "Area_5/office_21",
+    "Area_5/office_22",
+    "Area_5/office_23",
+    "Area_5/office_24",
+    "Area_5/office_25",
+    "Area_5/office_26",
+    "Area_5/office_27",
+    "Area_5/office_28",
+    "Area_5/office_29",
+    "Area_5/office_3",
+    "Area_5/office_30",
+    "Area_5/office_31",
+    "Area_5/office_32",
+    "Area_5/office_33",
+    "Area_5/office_34",
+    "Area_5/office_35",
+    "Area_5/office_36",
+    "Area_5/office_37",
+    "Area_5/office_38",
+    "Area_5/office_39",
+    "Area_5/office_4",
+    "Area_5/office_40",
+    "Area_5/office_41",
+    "Area_5/office_42",
+    "Area_5/office_5",
+    "Area_5/office_6",
+    "Area_5/office_7",
+    "Area_5/office_8",
+    "Area_5/office_9",
+    "Area_5/pantry_1",
+    "Area_5/storage_1",
+    "Area_5/storage_2",
+    "Area_5/storage_3",
+    "Area_5/storage_4",
+    "Area_5/WC_1",
+    "Area_5/WC_2"
+  ],
+  "seed": 0,
+  "files": [
+    {
+      "file": "gaussian_sigma0.005.npz",
+      "family": "gaussian",
+      "params": {
+        "sigma": 0.005
+      }
+    },
+    {
+      "file": "gaussian_sigma0.01.npz",
+      "family": "gaussian",
+      "params": {
+        "sigma": 0.01
+      }
+    },
+    {
+      "file": "gaussian_sigma0.02.npz",
+      "family": "gaussian",
+      "params": {
+        "sigma": 0.02
+      }
+    },
+    {
+      "file": "outlier_ratio0.05.npz",
+      "family": "outlier",
+      "params": {
+        "ratio": 0.05
+      }
+    },
+    {
+      "file": "outlier_ratio0.10.npz",
+      "family": "outlier",
+      "params": {
+        "ratio": 0.1
+      }
+    },
+    {
+      "file": "outlier_ratio0.20.npz",
+      "family": "outlier",
+      "params": {
+        "ratio": 0.2
+      }
+    },
+    {
+      "file": "density_ratio0.10.npz",
+      "family": "density",
+      "params": {
+        "ratio": 0.1
+      }
+    },
+    {
+      "file": "density_ratio0.30.npz",
+      "family": "density",
+      "params": {
+        "ratio": 0.3
+      }
+    },
+    {
+      "file": "density_ratio0.50.npz",
+      "family": "density",
+      "params": {
+        "ratio": 0.5
+      }
+    },
+    {
+      "file": "mixed_default.npz",
+      "family": "mixed",
+      "params": {
+        "sigma": 0.01,
+        "outlier_ratio": 0.1,
+        "drop_ratio": 0.2
+      }
+    }
+  ]
+}

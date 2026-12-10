@@ -1,0 +1,11 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+runs/
+*.las
+*.laz
+*.zip
+.DS_Store
+Thumbs.db

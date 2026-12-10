@@ -1,0 +1,35 @@
+# PointCleanNet backbone baseline on Density noise.
+data:
+  root: "D:/My/22/数据集/公开数据集/Stanford3dDataset_v1.2_Aligned_Version"
+  num_points: 8192
+  patches_per_room: 2
+  preload: true
+  noise_type: "density"
+  noise_params: {ratio: 0.30}
+  k: 16
+  num_workers: 0
+
+model:
+  type: "pcn"
+  in_geom: 12
+
+loss:
+  lam_n: 0.1
+  lam_s: 0.2
+  lam_b: 0.0
+  lam_o: 0.0
+  lam_cls: 0.0
+  lam_type: 0.0
+  chunk: 2048
+  loss_points: 4096
+
+train:
+  batch_size: 1
+  epochs: 8
+  lr: 1.0e-3
+  weight_decay: 1.0e-5
+  seed: 0
+  val_every: 2
+  save_every: 1
+  out_dir: "D:/My/22/runs/pcn_density"
+  log_every: 20
